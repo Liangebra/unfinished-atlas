@@ -16,7 +16,7 @@ main{width:min(100%,450px);margin:0 auto;padding:18px 18px max(16px,env(safe-are
 <div class="status" id="status" aria-live="polite"></div>
 <button class="primary" id="confirm" disabled>落子</button>
 <footer class="bottom"><span class="edition">INTERVAL / 01</span><button class="textbutton" id="restart">新一局</button></footer>
-</main><dialog class="dialog" id="rules"><h2>给自己留一点余地。</h2><p>你与对手同时选择一个空格落子。每枚棋子影响周围八格；空格归影响它的棋子较多的一方，数量相同则保持中立。</p><div class="example" aria-label="一枚棋子影响周围八格"><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span></div><p>双方选中同一格，它将成为中立的障碍。棋子一旦落下便不能移动。十一轮后，拥有更多格子的一方获胜。</p><p>浅青和浅赤是当前势力范围，实心圆是棋子。对手在你选格之前就已决定本轮落点。</p><button class="primary" id="close">开始 / 返回棋局</button><p><a href="./sandbox.html">旧版《未尽之地》沙盒</a></p></dialog>
+</main><dialog class="dialog" id="rules"><h2>给自己留一点余地。</h2><p>你与对手同时选择一个空格落子。每枚棋子影响周围八格；空格归影响它的棋子较多的一方，数量相同则保持中立。</p><div class="example" aria-label="一枚棋子影响周围八格"><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span></div><p>双方选中同一格，它将成为中立的障碍。棋子一旦落下便不能移动。十一轮后，拥有更多格子的一方获胜。</p><p>浅青和浅赤是当前势力范围，实心圆是棋子。对手在你选格之前就已决定本轮落点。</p><button class="primary" id="close">开始 / 返回棋局</button></dialog>
 <dialog class="dialog" id="resetdialog"><h2>重新开始？</h2><p>当前对局将被替换，生成另一张棋盘。</p><button class="primary" id="reset">开启新局</button><button class="secondary" id="cancel">继续此局</button></dialog>
 <script>'use strict';
 
