@@ -16,8 +16,4 @@ A game of influence. 一场关于边界的对弈。
 
 GitHub Pages：main / root。直接打开 index.html 即可运行。
 
-## 旧版本
-
-原《未尽之地》沙盒保留在 [sandbox.html](https://liangebra.github.io/unfinished-atlas/sandbox.html)，其存档键与新游戏独立。
-
 规则模拟：100 个种子、1100 个回合通过落子合法性、冲突处理、计分一致性和状态检查。
